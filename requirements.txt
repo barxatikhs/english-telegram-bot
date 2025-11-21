@@ -1,0 +1,5 @@
+python-telegram-bot
+gspread
+google-api-python-client
+oauth2client
+apscheduler
